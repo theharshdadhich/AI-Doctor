@@ -1,0 +1,23 @@
+# Virtual environment
+venv/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Gradio cache
+.gradio/
+
+# Audio files (generated)
+*.mp3
+*.wav
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VSCode settings (optional, if you don’t want to share workspace settings)
+.vscode/
